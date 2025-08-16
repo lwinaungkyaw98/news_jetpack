@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NewsJetpack</string>
+    <string name="notification">Notifications</string>
+    <string name="search">Search</string>
+    <string name="settings">Settings</string>
+    <string name="darkMode">DarkMode\n</string>
+</resources>
